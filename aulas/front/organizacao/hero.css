@@ -1,0 +1,30 @@
+/* =========================================================
+   HERO (texto pequeno, botão pequeno, contraste fraco)
+   ========================================================= */
+.hero {
+    background-color: #dcd7d7;
+    padding: 12px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 20px;
+    /* pequeno para um título */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #5b5959;
+    /* cinza médio = contraste fraco */
+}
+
+.search-btn {
+    background: #ff043e;
+    /* cor vibrante sem paleta consistente */
+    color: rgb(241, 203, 203);
+    /* contraste ruim */
+    padding: 4px 8px;
+    /* botão minúsculo (tocar no mobile é difícil) */
+    border: none;
+    border-radius: 20px;
+    padding: 8px 12px 8px 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}

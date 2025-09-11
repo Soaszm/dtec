@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 100px;
+        }
+        .container{
+            background-color: rgb(246, 245, 245);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+
+        }
+        h2{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .adicionar{
+            background-color: rgb(1, 97, 207);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            height: 30px;
+            width: 130px;
+            cursor: pointer;
+        }
+       
+        input{
+            height: 20px;
+            padding: 5px;
+            border-radius: 5px;
+            border: 2px solid black;
+        }
+        li{
+            list-style: none;
+            display: flex;
+            justify-content: right;
+        }
+    </style>
+</head>
+<body>
+
+      <script>
+            function adicionartarefa() {
+            const tarefa = document.getElementById('novatarefa').value;
+            const lista = document.getElementById('lista');
+            const novoItem = document.createElement('li');
+            novoItem.textContent = tarefa;
+            lista.appendChild(novoItem);
+            document.getElementById('novatarefa').value = '';
+        }
+            function removertarefa() {
+
+            }
+    </script>
+
+    <div class="container">
+    <h2>Lista de tarefas</h2>
+    <input id="novatarefa" type="text" placeholder="Digite uma tarefa...">
+    <button class="adicionar" onclick="adicionartarefa()">Adicionar</button>
+    <ul id="lista"></ul>
+    </div>
+
+</body>
+</html>

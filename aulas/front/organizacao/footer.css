@@ -1,0 +1,12 @@
+/* =========================================================
+   FOOTER (contraste ruim, tipografia pequena)
+   ========================================================= */
+footer {
+    background-color: #dcd7d7;
+    text-align: center;
+    font-size: 15px;
+    /* pequeno */
+    color: #727272;
+    /* contraste baixo */
+    padding: 10px;
+}

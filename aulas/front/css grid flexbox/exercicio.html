@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid1{
+            border: 2px solid rgb(55, 55, 72);
+            background-color: white;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);  
+            grid-template-rows: repeat(4, 1fr); 
+            column-gap: 10px;
+            row-gap: 5px;
+            height: 48vh;
+        }
+       .caixa{
+            border: 1px solid rgb(112, 103, 103);
+            display: flex; 
+            justify-content: center;
+            align-items: center;
+            grid-column: 1/4;
+            height: 50px;
+            background-color: darkgray;
+       }
+       .foto1{
+            border: 1px solid blue;
+            grid-column: 1/2;
+            height: auto;
+            grid-row: 2/3;
+
+       }
+       .foto2{
+            border: 1px solid blue;
+            grid-column: 2/3;
+            height: auto;
+       }
+       .foto3{
+            border: 1px solid blue;
+            grid-column: 3/4;
+            height: auto;
+       }
+       .grid2{
+            border: 2px solid rgb(55, 55, 72);
+            background-color: white;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);  
+            grid-template-rows: repeat(4, 1fr); 
+            column-gap: 10px;
+            row-gap: 5px;
+            height: 120vh;
+       }
+       .caixa2{
+            border: 1px solid rgb(112, 103, 103);
+            display: flex; 
+            justify-content: center;
+            align-items: center;
+            grid-column: 1/4;
+            height: 50px;
+            background-color: darkgray;
+       }
+       .ft1{
+            border: 1px solid blue;
+            grid-column: 1/2;
+            height: auto;
+            grid-row: 2/3;
+       }
+       .ft2{
+            border: 1px solid blue;
+            grid-column: 2/3;
+            height: auto;
+            grid-row: 2/3;
+       }
+       .ft3{
+            border: 1px solid blue;
+            grid-column: 3/4;
+            height: auto;
+            grid-row: 2/3;
+       }
+       .ft4{
+            border: 1px solid blue;
+            grid-column: 1/2;
+            height: auto;
+            grid-row: 3/4;
+       }
+       .ft5{
+            border: 1px solid blue;
+            grid-column: 2/3;
+            height: auto;
+            grid-row: 3/4;
+       }
+       .ft6{
+            border: 1px solid blue;
+            grid-column: 3/4;
+            height: auto;
+            grid-row: 3/4;
+       }
+
+
+       
+    </style>
+</head>
+<body>
+  <div class="grid1">
+        
+    
+    <div class="caixa">
+        <h1>grid basico</h1>
+    </div>
+    <div class="foto1">
+        <img src="https://portalrapmais.com/wp-content/uploads/2020/09/matue-youtube-1.jpg" alt="" width="450px">
+    </div>
+    <div class="foto2">
+        <img src="https://portalrapmais.com/wp-content/uploads/2020/09/matue-youtube-1.jpg" alt="" width="450px">
+    </div>
+    <div class="foto3">
+        <img src="https://portalrapmais.com/wp-content/uploads/2020/09/matue-youtube-1.jpg" alt="" width="450px">
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="caixa2">
+        <h1>layout de cards</h1>
+    </div>
+    <div class="ft1">
+        <img src="https://images.genius.com/859e9d73a2fb06a580c3cf80384f3eab.1000x563x1.jpg" alt="" width="450px">
+        <h3 style="text-align: center;">produto1</h3>
+        <p style="text-align: center;">1000</p>
+    </div>
+    <div class="ft2">
+        <img src="https://images.genius.com/859e9d73a2fb06a580c3cf80384f3eab.1000x563x1.jpg" alt="" width="450px">
+        <h3 style="text-align: center;">produto1</h3>
+        <p style="text-align: center;">1000</p>
+    </div>
+     <div class="ft3">
+        <img src="https://images.genius.com/859e9d73a2fb06a580c3cf80384f3eab.1000x563x1.jpg" alt="" width="450px">
+        <p style="text-align: center;">1000</p>
+    </div>
+     <div class="ft4">
+        <img src="https://images.genius.com/859e9d73a2fb06a580c3cf80384f3eab.1000x563x1.jpg" alt="" width="450px">
+        <h3 style="text-align: center;">produto1</h3>
+        <p style="text-align: center;">1000</p>
+    </div>
+     <div class="ft5">
+       <img src="https://images.genius.com/859e9d73a2fb06a580c3cf80384f3eab.1000x563x1.jpg" alt="" width="450px">
+        <h3 style="text-align: center;">produto1</h3>
+        <p style="text-align: center;">1000</p>
+    </div>
+     <div class="ft6">
+        <img src="https://images.genius.com/859e9d73a2fb06a580c3cf80384f3eab.1000x563x1.jpg" alt="" width="450px">
+        <p style="text-align: center;">1000</p>
+    </div>
+  </div>
+</body>
+</html>

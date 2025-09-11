@@ -1,0 +1,32 @@
+/* =========================================================
+   CARD (tipografia pequena e preço com baixo contraste)
+   ========================================================= */
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 5px;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* MUITO pequeno para leitura confortável */
+    background: #fff;
+    width: 270px;
+    
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.preco {
+    color: #474646;
+    /* quase invisível */
+    font-size: 15px;
+    /* pequeno */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
