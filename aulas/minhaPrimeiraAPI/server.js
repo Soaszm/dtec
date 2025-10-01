@@ -14,7 +14,7 @@ app.use(express.json());
 app.use(cors())
 
 //porta onde api vai rodar
-const PORT = 3000;
+const PORT = 3001;
 
 
 let usuarios = [
@@ -63,8 +63,10 @@ app.delete('/usuarios/:id', (req,res) =>{
 })
 
 app.post('/usuario/', (req,res) => {
+    const ultimoId =usuarios.reduce((max, usuario) => Math.max(max,usuario.id), 0)
+
     const novoUsuario = {
-        id: usuario.length + 1,
+        id: ultimoId + 1,
         nome: req.body.nome,
         idade: req.body.idade
     };
